@@ -112,7 +112,7 @@ def nav(cur):
         return f'<li><a href="{href}"{on}>{label}</a></li>'
     sub = "".join(f'<li><a href="/about-fungal-taxa/{s}">{t}</a></li>' for s, t, _ in ABOUT)
     return f'''<header class="site-head"><div class="wrap">
-  <a class="brand" href="/" aria-label="{SHORT} home"><img class="mark" src="/assets/logo-192.png" alt="" width="54" height="54"><span class="brand-text"><span class="brand-name">Fungal Taxa</span><span class="brand-sub">Systematics &amp; Evolution</span></span></a>
+  <a class="brand" href="/" aria-label="{SHORT} home"><img class="mark" src="/assets/mark.png" alt="" width="54" height="54"><span class="brand-text"><span class="brand-name">Fungal Taxa</span><span class="brand-sub">Systematics &amp; Evolution</span></span></a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span><span class="sr">Menu</span></button>
   <nav id="nav" aria-label="Main"><ul>{a("/", "Home", "home")}<li class="has-sub"><button type="button" aria-expanded="false">About<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><ul class="sub">{sub}</ul></li>{a("/articles", "Articles", "articles")}{a("/editorial-board", "Editorial Board", "board")}{a("/contact-us", "Contact", "contact")}</ul>
     <a class="top-submit nav-submit" href="{SUBMIT}">Submit</a>
@@ -132,7 +132,7 @@ def foot():
 <footer class="site-foot">
   <div class="wrap foot-grid">
     <div>
-      <a class="brand brand-foot" href="/"><img class="mark" src="/assets/logo-192.png" alt="" width="54" height="54"><span class="brand-text"><span class="brand-name">Fungal Taxa</span><span class="brand-sub">Systematics &amp; Evolution</span></span></a>
+      <a class="brand brand-foot" href="/"><img class="mark" src="/assets/mark.png" alt="" width="54" height="54"><span class="brand-text"><span class="brand-name">Fungal Taxa</span><span class="brand-sub">Systematics &amp; Evolution</span></span></a>
       <p class="foot-pub">Published by {PUBLISHER}. Publisher email: <a href="mailto:{PUB_EMAIL}">{PUB_EMAIL}</a></p>
     </div>
     <div><h2>Journal</h2><ul>
